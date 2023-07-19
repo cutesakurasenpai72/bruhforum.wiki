@@ -1,9 +1,9 @@
 [Home](Home)
 
 <details>
-<summary>Expandable List</summary>
+<summary>Installation</summary>
 
-* [Link 1](Link1)
+* [Requirements](Requirements)
 * [Link 2](Link2)
 * [Link 3](Link3)
 * [Link 4](Link4)
