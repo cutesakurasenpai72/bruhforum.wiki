@@ -1,9 +1,9 @@
-[Home](Home)
+[**Home**](Home)
 
 <details>
-<summary>Installation</summary>
+<summary>**Installation**</summary>
 
-* [Requirements](Requirements)
+* [**Requirements**](Requirements)
 * [Link 2](Link2)
 * [Link 3](Link3)
 * [Link 4](Link4)
