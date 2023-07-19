@@ -1,7 +1,7 @@
 ### [Home](Home)
 
 <details>
-### <summary>Installation</summary>
+<summary>Installation</summary>
 
 ### * [Requirements](Requirements)
 ### * [Link 2](Link2)
